@@ -8,6 +8,10 @@ Notable changes are documented in this file, whose format follows [Keep a Change
 
 - Support for hashing UTF-8 `String` inputs without an intermediate `ByteArray`. (#155)
 
+### Removed
+
+- **Breaking:** Artifacts for `watchosArm32`, `tvosX64`, and `macosX64` will no longer be published because [Kotlin 2.5.0 no longer compiles these targets](https://kotlinlang.org/docs/whatsnew25.html#support-for-xcode-27-and-changes-to-native-target-support).
+
 ## [0.4.2] - 2025-12-17
 
 ### Added
