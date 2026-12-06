@@ -8,6 +8,10 @@ Notable changes are documented in this file, whose format follows [Keep a Change
 
 - Support for hashing UTF-8 `String` inputs without an intermediate `ByteArray`. (#155)
 
+### Removed
+
+- **Breaking:** Kotlin 2.5.0 no longer compiles `watchosArm32`, `tvosX64`, or `macosX64`. Artifacts for these targets will no longer be published. (#176)
+
 ## [0.4.2] - 2025-12-17
 
 ### Added
