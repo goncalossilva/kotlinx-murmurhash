@@ -10,7 +10,7 @@ Notable changes are documented in this file, whose format follows [Keep a Change
 
 ### Removed
 
-- **Breaking:** Kotlin 2.5.0 no longer compiles `watchosArm32`, `tvosX64`, or `macosX64`. Artifacts for these targets will no longer be published. (#176)
+- **Breaking:** Artifacts for `watchosArm32`, `tvosX64`, and `macosX64` will no longer be published because [Kotlin 2.5.0 no longer compiles these targets](https://kotlinlang.org/docs/whatsnew25.html#support-for-xcode-27-and-changes-to-native-target-support).
 
 ## [0.4.2] - 2025-12-17
 
